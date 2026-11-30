@@ -28,4 +28,4 @@ readinessProbe:
   periodSeconds: 60
   timeoutSeconds: 60
 logPipeline:
-  enabled: false
+  enabled: true
