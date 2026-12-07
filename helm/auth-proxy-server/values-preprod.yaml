@@ -1,7 +1,7 @@
 environment: "preprod"
 
 image:
-  tag: "0.3.26"
+  tag: "0.3.27"
 
 initContainers:
 - name: htdocs
