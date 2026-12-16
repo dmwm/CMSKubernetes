@@ -48,6 +48,23 @@ spec:
           limits:
             memory: "6Gi"
             cpu: "4000m"
+        livenessProbe:
+          exec:
+            command:
+            - /data/mongo
+            - --host
+            - "127.0.0.1"
+            - --port
+            - "8230"
+            - --norc
+            - --quiet
+            - --eval
+            - 'quit(db.runCommand({ping: 1}).ok === 1 ? 0 : 1)'
+            - admin
+          initialDelaySeconds: 120
+          failureThreshold: 3
+          periodSeconds: 60
+          timeoutSeconds: 10
         ports:
         - containerPort: 8230
           protocol: TCP
