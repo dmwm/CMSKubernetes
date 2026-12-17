@@ -59,7 +59,7 @@ All definitions here are taken from [kubernetes](https://kubernetes.io/docs/conc
 
 - Traefik: is a proxy and load balancer in front of k8s cluster to route
   incomong user requests, for more information see
-  [traefik documentation](https://docs.traefik.io/basics/).
+  [traefik documentation](https://doc.traefik.io/traefik/v1.7/basics/).
   Traefik architecture consists of several sub-systems:
   - incoming requests end on entrypoints, as the name suggests, they are the
     network entry points into Traefik (listening port, SSL, traffic
@@ -167,7 +167,7 @@ ssh -i ~/.ssh/cloud -o ConnectTimeout=30 -o UserKnownHostsFile=/dev/null -o Stri
 - [Kubernetes deployment](https://pascalnaber.wordpress.com/2017/10/27/configure-ingress-on-kubernetes-using-azure-container-service/)
 - [Traefik configuration](https://medium.com/@patrickeasters/using-traefik-with-tls-on-kubernetes-cb67fb43a948)
 - [Traefik files](https://github.com/patrickeasters/traefik-k8s-tls-example)
-- [Traefik Kubernetes](https://docs.traefik.io/configuration/backends/kubernetes/)
+- [Traefik Kubernetes](https://doc.traefik.io/traefik/v1.7/configuration/backends/kubernetes/)
 - [Ingress+Traefik+LetsEncrypt](https://blog.osones.com/en/kubernetes-ingress-controller-with-traefik-and-lets-encrypt.html)
 - [Manage LetsEncrypt](https://github.com/vkuznet/kube-cert-manager)
 - [Auto LetsEncrypt](https://github.com/jetstack/kube-lego)
