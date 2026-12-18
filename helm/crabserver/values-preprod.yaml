@@ -1,6 +1,6 @@
 environment: preprod
 image:
-  tag: v3-261209
+  tag: pypi-preprod-1797604307
 ciServiceAccount:
   enabled: false
 livenessProbe:
